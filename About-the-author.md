@@ -1,9 +1,14 @@
-TJ Debnam is a Hospice Chaplain and Pastor and passionate storyteller with a love for action, fantasy, history, and theology. A native of Nashville, TN. He draws inspiration from fatherhood, stories of perseverance, weaving it into compelling narratives that engage and inspire readers.
+TJ Debnam is a novelist, creative strategist, and multimedia storyteller with a gift for blending military precision, Black legacy, and emotional depth into unforgettable narratives. A proud Foundational Black American, TJ brings the Debrouix family to life in Family Affair: Eye for an Eye – Book Alpha, the first installment of a sweeping saga that fuses combat action, ancestral legacy, and raw human emotion. TJ is a proud veteran of the US Army,serving from 2000-2005.
 
-When not writing, TJ enjoys watching movies, reading, or taking in the beauty of nature exploring new ideas, and connecting with readers around the world. His work has been featured in Library of Congress a dissertation on mass incarceration.
+Born and raised in the South with deep cultural roots, TJ channels real-life inspirations into characters who fight for justice, truth, and family. His writing captures the pulse of Black brilliance, brotherhood, and the battles—seen and unseen—that define a generation.
 
-A Family Affair: An Eye for an Eye, Book Alpha is his debut novel and reflects family, duality, hurt, trauma is the purpose behind the book. With a unique voice and a deep commitment to the value of family, heritage, and community TJ continues to push boundaries and challenge perspectives through the power of storytelling.
+When not writing, TJ develops immersive content, character dossiers, and digital archives for the Family Affair universe. He is also the creator of the Vault Legacy Archive, where readers can explore timelines, visuals, and backstories tied to the series.
 
+Connect with TJ Debnam:
+🌐 Website: [familyaffairnovel.com](https://familyaffairnovel.com/)
+📸 Instagram: [@dr.tjosirisd](https://instagram.com/dr.tjosirisd)
+📘 Facebook: TJ Debnam (Osiris)
+💻 GitHub: [DrTJ-Osiris](https://github.com/DrTJ-Osiris)
 You can connect with Dr. TJ Debnam at:
 📧 Email: [infofamilyaffairnovel@gmail.com](mailto:infofamilyaffairnovel@gmail.com) 
 🌐 Website: https://github.com/DrTJ-Osiris/aabo-gallary/wiki/_new?wiki%5Bname%5D=_Footer 
