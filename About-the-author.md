@@ -1,8 +1,8 @@
-TJ Debnam is a novelist, creative strategist, and multimedia storyteller with a gift for blending military precision, Black legacy, and emotional depth into unforgettable narratives. A proud Foundational Black American, TJ brings the Debrouix family to life in Family Affair: Eye for an Eye – Book Alpha, the first installment of a sweeping saga that fuses combat action, ancestral legacy, and raw human emotion. TJ is a proud veteran of the US Army,serving from 2000-2005.
+TJ Debnam is a novelist, creative strategist, and multimedia storyteller with a gift for blending military precision, Black legacy, and emotional depth into unforgettable narratives. A proud veteran of the U.S. Army, TJ served from 2000 to 2005 as part of the elite Airborne Parachute Riggers. As a Foundational Black American, he brings deep cultural reverence and lived experience to his work—most notably in Family Affair: Eye for an Eye – Book Alpha, the first installment of a sweeping saga that fuses combat action, ancestral heritage, and raw human emotion.
 
-Born and raised in the South with deep cultural roots, TJ channels real-life inspirations into characters who fight for justice, truth, and family. His writing captures the pulse of Black brilliance, brotherhood, and the battles—seen and unseen—that define a generation.
+Born and raised in the South with deep cultural roots, TJ channels real-life experiences into characters who fight for justice, truth, and family. His writing captures the pulse of Black brilliance, brotherhood, and the battles—seen and unseen—that define a generation.
 
-When not writing, TJ develops immersive content, character dossiers, and digital archives for the Family Affair universe. He is also the creator of the Vault Legacy Archive, where readers can explore timelines, visuals, and backstories tied to the series.
+When not writing, TJ develops immersive content, character dossiers, and digital archives for the Family Affair universe. He is also the visionary behind the Vault Legacy Archive, an evolving digital space where readers can explore timelines, visuals, and hidden histories tied to the Debrouix saga.
 
 Connect with TJ Debnam:
 🌐 Website: [familyaffairnovel.com](https://familyaffairnovel.com/)
